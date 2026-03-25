@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About page for the Quiet Journal demo website.">
+  <title>About | Quiet Journal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="about">
+  
+      <header class="header">
+        <div class="container header__inner">
+          <a class="brand" href="index.html" aria-label="Quiet Journal home">
+            <span class="brand__name">Quiet Journal</span>
+            <span class="brand__tag">Editorial demo website</span>
+          </a>
+
+          <nav class="header__nav" aria-label="Primary navigation">
+            <a href="index.html" data-nav-item="home">Home</a>
+            <a href="blog.html" data-nav-item="blog">All stories</a>
+            <a href="category.html" data-nav-item="category">Technology</a>
+            <a href="editors-picks.html" data-nav-item="picks">Editor's picks</a>
+            <a href="about.html" data-nav-item="about">About</a>
+            <a href="contact.html" data-nav-item="contact">Contact</a>
+          </nav>
+
+          <div class="header__actions">
+            <a class="btn btn--ghost" href="newsletter.html">Newsletter</a>
+            <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-menu-toggle>
+              <span></span>
+            </button>
+          </div>
+        </div>
+        <div class="mobile-nav-wrap">
+          <nav class="mobile-nav" data-mobile-nav aria-label="Mobile navigation">
+            <a href="index.html" data-nav-item="home">Home</a>
+            <a href="blog.html" data-nav-item="blog">All stories</a>
+            <a href="category.html" data-nav-item="category">Technology</a>
+            <a href="editors-picks.html" data-nav-item="picks">Editor's picks</a>
+            <a href="newsletter.html" data-nav-item="newsletter">Newsletter</a>
+            <a href="about.html" data-nav-item="about">About</a>
+            <a href="contact.html" data-nav-item="contact">Contact</a>
+          </nav>
+        </div>
+      </header>
+    
+  <main>
+    
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">About our story</span>
+    <h1 class="page-title">A demo publication shaped like a thoughtful editorial studio.</h1>
+    <p class="page-subtitle">The about page now feels connected to the homepage, archive, newsletter, and article detail pages without losing its narrative focus.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container about-grid">
+    <div class="about-copy">
+      <span class="eyebrow">Our point of view</span>
+      <h2>We build calm reading experiences for stories that deserve room.</h2>
+      <p>Quiet Journal is a fictional publication used for front-end demos. Its identity is simple: intentional typography, generous spacing, human-centered writing, and a refusal to make every module look the same.</p>
+      <div class="points-grid" style="margin-top:1.5rem;">
+        <div class="surface-card"><h3>Clarity</h3><p>Every layout decision should help the story read better.</p></div>
+        <div class="surface-card"><h3>Consistency</h3><p>Pages should feel related without becoming repetitive.</p></div>
+      </div>
+    </div>
+    <div class="info-panel">
+      <img src="assets/images/about-panel.svg" alt="About abstract illustration">
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container split-grid">
+    <div class="surface-card" style="padding:1.8rem;">
+      <span class="eyebrow">Timeline</span>
+      <div class="timeline" style="margin-top:1rem;">
+        <div class="timeline-item"><strong>2023</strong><div><h3>Concept drafted</h3><p>A collection of disconnected editorial page ideas started to form.</p></div></div>
+        <div class="timeline-item"><strong>2024</strong><div><h3>Visual language refined</h3><p>Typography, whitespace, and tonal surfaces became the core design tools.</p></div></div>
+        <div class="timeline-item"><strong>2026</strong><div><h3>Unified website demo</h3><p>The pages were rebuilt into one responsive front-end project with shared UI patterns.</p></div></div>
+      </div>
+    </div>
+    <div class="side-note">
+      <span class="eyebrow">Next steps</span>
+      <h3>Where readers go from here.</h3>
+      <p>Browse the archive, read the featured article, or subscribe to the newsletter to continue the demo journey.</p>
+      <div class="hero-actions" style="margin-top:1.25rem;">
+        <a class="btn btn--dark" href="blog.html">Read stories</a>
+        <a class="btn btn--light" href="newsletter.html">Join newsletter</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>
+  
+      <footer class="footer">
+        <div class="container footer__grid">
+          <div>
+            <span class="footer__eyebrow eyebrow">Quiet Journal</span>
+            <h2>One cohesive front-end demo, stitched into a complete editorial website.</h2>
+            <p class="page-subtitle">Shared navigation, shared footer, consistent spacing, responsive layouts, and working links across all pages.</p>
+          </div>
+
+          <div class="footer-links">
+            <span class="footer__eyebrow eyebrow">Explore</span>
+            <a href="blog.html">All stories</a>
+            <a href="editors-picks.html">Editor's picks</a>
+            <a href="category.html">Technology</a>
+            <a href="article.html?slug=slow-web">Detail page</a>
+          </div>
+
+          <div class="footer__newsletter">
+            <span class="footer__eyebrow eyebrow">Stay close</span>
+            <form class="newsletter-form" data-demo-form>
+              <input class="input" type="email" placeholder="Email address" aria-label="Email address for newsletter">
+              <button class="btn btn--dark" type="submit">Subscribe</button>
+              <div class="form-feedback" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+        <div class="container footer-bar">
+          <span>© <span data-year></span> Quiet Journal. Demo front-end project.</span>
+          <span>Built as a responsive multi-page editorial website.</span>
+        </div>
+      </footer>
+    
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ece7dd"/>
+      <stop offset="1" stop-color="#dfe6da"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#g)"/>
+  <rect x="72" y="82" width="1056" height="736" rx="34" fill="rgba(255,255,255,0.56)"/>
+  <rect x="124" y="144" width="430" height="534" rx="24" fill="rgba(255,255,255,0.72)"/>
+  <rect x="594" y="144" width="482" height="156" rx="24" fill="rgba(255,255,255,0.68)"/>
+  <rect x="594" y="336" width="220" height="342" rx="24" fill="#ffffff" fill-opacity="0.74"/>
+  <rect x="856" y="336" width="220" height="342" rx="24" fill="#ffffff" fill-opacity="0.56"/>
+  <path d="M160 198H514" stroke="#7D6A4A" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M630 238H1018" stroke="#7D6A4A" stroke-opacity="0.28" stroke-width="2"/>
+  <text x="160" y="286" fill="#2B2925" font-family="Georgia, Times New Roman, serif" font-size="82" letter-spacing="-2">About</text>
+  <text x="160" y="350" fill="#5E584F" font-family="Arial, Helvetica, sans-serif" font-size="28" letter-spacing="2">A PUBLICATION WITH A POINT OF VIEW</text>
+  <text x="630" y="392" fill="#2B2925" font-family="Georgia, Times New Roman, serif" font-size="48" letter-spacing="-1">Editorial modules</text>
+  <text x="630" y="448" fill="#5E584F" font-family="Arial, Helvetica, sans-serif" font-size="26">Shared navigation, thoughtful spacing, responsive structure.</text>
+  <text x="640" y="760" fill="#6B665E" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="4">QUIET JOURNAL</text>
+</svg>
